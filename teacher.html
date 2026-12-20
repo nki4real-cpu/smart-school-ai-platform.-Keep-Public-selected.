@@ -1,0 +1,53 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"><title>AI Teacher Assistant | SMART SCHOOL AI</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head><body><header>
+    <nav class="navbar">
+        <div class="logo">SMART <span>SCHOOL AI</span></div>
+        <a href="dashboard.html" class="login-btn">Dashboard</a>
+    </nav>
+</header><section class="teacher-section"><h1>AI Teacher Assistant</h1>
+
+<p>Generate professional teaching materials using Artificial Intelligence.</p>
+
+<div class="teacher-form">
+
+    <label>Subject</label>
+    <input type="text" id="subject" placeholder="Example: Biology">
+
+    <label>Class</label>
+    <select id="class">
+        <option value="">Select Class</option>
+        <option>JSS1</option>
+        <option>JSS2</option>
+        <option>JSS3</option>
+        <option>SS1</option>
+        <option>SS2</option>
+        <option>SS3</option>
+    </select>
+
+    <label>Lesson Topic</label>
+    <input type="text" id="topic" placeholder="Example: Photosynthesis">
+
+    <label>Lesson Duration</label>
+    <input type="text" id="duration" placeholder="Example: 40 minutes">
+
+    <button onclick="generateLesson()">
+        Generate Lesson Note
+    </button>
+<button onclick="window.print()">
+    Print Lesson Note
+</button>
+  <button onclick="downloadLesson()">
+    Download Lesson Note
+  </button>
+</div>
+
+<div id="lesson-output" class="lesson-output"></div>
+
+</section><script src="script.js"></script></body>
+</html>

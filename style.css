@@ -1,0 +1,367 @@
+/* GENERAL SETTINGS */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  }
+
+html {
+scroll-behavior: smooth;
+}
+
+body {
+background: #f4f7fc;
+color: #26344a;
+line-height: 1.6;
+}
+
+/* NAVIGATION */
+header {
+background: #071b3a;
+padding: 18px 6%;
+}
+
+.navbar {
+display: flex;
+justify-content: space-between;
+align-items: center;
+flex-wrap: wrap;
+}
+
+.logo {
+color: white;
+font-size: 23px;
+font-weight: bold;
+}
+
+.logo span {
+color: #35b8e8;
+}
+
+.nav-links {
+display: flex;
+list-style: none;
+gap: 25px;
+}
+
+.nav-links a {
+color: white;
+text-decoration: none;
+font-size: 15px;
+}
+
+.nav-links a:hover {
+color: #35b8e8;
+}
+
+.login-btn {
+background: #159bd3;
+color: white;
+padding: 10px 22px;
+border-radius: 5px;
+text-decoration: none;
+}
+
+/* HERO SECTION */
+.hero {
+min-height: 480px;
+padding: 90px 7%;
+display: flex;
+align-items: center;
+background: linear-gradient(
+120deg,
+#071b3a,
+#124e83
+);
+color: white;
+}
+
+.hero-content {
+max-width: 750px;
+}
+
+.hero h1 {
+font-size: 43px;
+margin-bottom: 15px;
+}
+
+.hero h1 span {
+color: #38c5f0;
+}
+
+.hero h2 {
+font-size: 23px;
+margin-bottom: 15px;
+}
+
+.hero p {
+font-size: 17px;
+margin-bottom: 28px;
+}
+
+.hero-buttons a {
+display: inline-block;
+padding: 12px 23px;
+margin: 5px;
+border-radius: 5px;
+text-decoration: none;
+font-weight: bold;
+}
+
+.primary-btn {
+background: #159bd3;
+color: white;
+}
+
+.secondary-btn {
+border: 1px solid white;
+color: white;
+}
+
+/* ABOUT SECTION */
+.about {
+padding: 65px 8%;
+text-align: center;
+}
+
+.about h2,
+.services h2,
+.contact h2 {
+color: #071b3a;
+font-size: 30px;
+margin-bottom: 20px;
+}
+
+.about p {
+max-width: 800px;
+margin: auto;
+font-size: 17px;
+}
+
+/* SERVICES SECTION */
+.services {
+padding: 65px 7%;
+text-align: center;
+background: white;
+}
+
+.service-container {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 25px;
+margin-top: 35px;
+}
+
+.service-card {
+background: #f3f7fc;
+padding: 30px 20px;
+border-radius: 10px;
+border-bottom: 4px solid #159bd3;
+transition: 0.3s;
+}
+
+.service-card:hover {
+transform: translateY(-5px);
+box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.service-card h3 {
+color: #0b4777;
+margin-bottom: 12px;
+}
+
+/* CONTACT SECTION */
+.contact {
+padding: 60px 7%;
+text-align: center;
+background: #e8f2fc;
+}
+
+/* FOOTER */
+footer {
+background: #071b3a;
+color: white;
+text-align: center;
+padding: 25px;
+font-size: 14px;
+}
+
+/* TABLET RESPONSIVENESS */
+@media (max-width: 900px) {
+
+.service-container {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.hero h1 {
+    font-size: 35px;
+}
+
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 600px) {
+
+header {
+    padding: 15px 5%;
+}
+
+.navbar {
+    flex-direction: column;
+    gap: 15px;
+}
+
+.nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.hero {
+    min-height: 400px;
+    padding: 65px 6%;
+}
+
+.hero h1 {
+    font-size: 30px;
+}
+
+.hero h2 {
+    font-size: 19px;
+}
+
+.hero p {
+    font-size: 15px;
+}
+
+.service-container {
+    grid-template-columns: 1fr;
+}
+
+.about h2,
+.services h2,
+.contact h2 {
+    font-size: 25px;
+}
+
+}
+/* DASHBOARD DESIGN */
+
+.dashboard {
+padding: 60px 7%;
+text-align: center;
+min-height: 75vh;
+}
+
+.dashboard h1 {
+color: #071b3a;
+margin-bottom: 12px;
+}
+
+.dashboard-container {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 25px;
+margin-top: 45px;
+}
+
+.dashboard-card {
+background: white;
+padding: 35px 20px;
+border-radius: 12px;
+box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+border-top: 5px solid #159bd3;
+}
+
+.dashboard-card h2 {
+color: #0b4777;
+margin-bottom: 15px;
+}
+
+.dashboard-card button {
+background: #159bd3;
+color: white;
+border: none;
+padding: 12px 22px;
+border-radius: 5px;
+margin-top: 20px;
+cursor: pointer;
+}
+
+.dashboard-card button:hover {
+background: #071b3a;
+}
+
+@media (max-width: 800px) {
+
+.dashboard-container {
+    grid-template-columns: 1fr;
+}
+
+}
+/* AI TEACHER ASSISTANT */
+
+.teacher-section {
+padding: 50px 7%;
+max-width: 950px;
+margin: auto;
+text-align: center;
+}
+
+.teacher-section h1 {
+color: #071b3a;
+margin-bottom: 10px;
+}
+
+.teacher-form {
+background: white;
+padding: 30px;
+margin-top: 30px;
+border-radius: 12px;
+box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+text-align: left;
+}
+
+.teacher-form label {
+display: block;
+margin-top: 18px;
+font-weight: bold;
+}
+
+.teacher-form input,
+.teacher-form select {
+width: 100%;
+padding: 13px;
+margin-top: 8px;
+border: 1px solid #ccc;
+border-radius: 5px;
+font-size: 16px;
+}
+
+.teacher-form button {
+width: 100%;
+padding: 15px;
+margin-top: 25px;
+background: #159bd3;
+color: white;
+border: none;
+border-radius: 5px;
+font-size: 16px;
+}
+
+.lesson-output {
+margin-top: 30px;
+padding: 25px;
+background: white;
+border-radius: 10px;
+text-align: left;
+white-space: pre-wrap;
+}
+
+@media(max-width:600px) {
+.teacher-form {
+padding: 20px;
+}
+}
